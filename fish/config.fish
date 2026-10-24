@@ -35,6 +35,7 @@ fish_add_path ~/go/bin/
 fish_add_path ~/.local/bin
 fish_add_path ~/.local/elixir-ls
 fish_add_path /opt/homebrew/bin
+fish_add_path ~/.lmstudio/bin
 
 # bun
 set --export BUN_INSTALL "$HOME/.bun"
