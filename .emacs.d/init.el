@@ -236,6 +236,10 @@
   (org-babel-do-load-languages
    'org-babel-load-languages '((shell . t))))
 
+;; Compact LaTeX/PDF export defaults (no TOC, small margins, tight lists).
+(use-package org-pdf-export
+  :after org)
+
 (use-package markdown-mode
   :ensure t
   :mode ("README\\.md\\'" . gfm-mode)
